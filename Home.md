@@ -15,3 +15,11 @@ Se você é um verdadeiro entusiasta do mundo gamer, então a MerchantStore é o
 Na MerchantStore, nossa paixão pelos jogos é incomparável e nosso compromisso com os clientes é inabalável. Se você é um verdadeiro amante dos jogos em busca da experiência definitiva, então não procure mais a MerchantStore. Pois, é seu destino final. Venha nos visitar e descubra por que somos a escolha número um para os verdadeiros aficionados por jogos.
 
 "HEHEHEA! Thank you."
+
+***
+
+Membros do Grupo:
+Thiago Garcia Santana       RA:
+Marcio Forner N. Almeida    RA:
+Guilherme Couto Gomes       RA:
+Lucas Dias Batista          RA:

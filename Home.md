@@ -19,7 +19,7 @@ Na MerchantStore, nossa paixão pelos jogos é incomparável e nosso compromisso
 ***
 
 Membros do Grupo:
-Thiago Garcia Santana       RA:
-Marcio Forner N. Almeida    RA:
-Guilherme Couto Gomes       RA:
-Lucas Dias Batista          RA:
+Thiago Garcia Santana       RA: 22.122.003-1
+Marcio Forner N. Almeida    RA: 22.122.040-3
+Guilherme Couto Gomes       RA: 22.122.035-3
+Lucas Dias Batista          RA: 22.122.065-0

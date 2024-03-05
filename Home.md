@@ -11,8 +11,7 @@ Se você é um verdadeiro entusiasta do mundo gamer, então a MerchantStore é o
 
 **Ambiente Acolhedor e Atendimento de Ponta:** _"Over here, stranger."_ Na MerchantStore, não é apenas sobre comprar jogos, é sobre viver e respirar a cultura dos jogos. Com items exclusivos e uma equipe apaixonada e experiente, garantimos que cada visita ao nosso site seja uma experiência memorável. De ficar por dentro dos últimos lançamentos a participar de eventos online emocionantes, nunca estamos parados "For gamers, by gamers".
 
-**Serviços Adicionais e Suporte Contínuo:** _"Aaah! I'll buy it at a high price."_ Além de oferecer uma ampla seleção de jogos, também fornecemos uma série de serviços adicionais para atender às suas necessidades. De pré-vendas de jogos exclusivos a trocas e anúncio dos seus jogos usados. estamos aqui para garantir que você tenha a melhor experiência de jogo possível! desde o momento em que entra em nossa loja até o momento em que está jogando em casa.
-Na MerchantStore, nossa paixão pelos jogos é incomparável e nosso compromisso com os clientes é inabalável. Se você é um verdadeiro amante dos jogos em busca da experiência definitiva, então não procure mais a MerchantStore. Pois, é seu destino final. Venha nos visitar e descubra por que somos a escolha número um para os verdadeiros aficionados por jogos.
+**Serviços Adicionais e Suporte Contínuo:** _"Aaah! I'll buy it at a high price."_ A MerchantStore oferece uma vasta seleção de jogos e serviços adicionais para garantir a melhor experiência aos clientes. Desde pré-vendas de jogos exclusivos até trocas e anúncios de jogos usados, sempre comprometidos em fornecer suporte contínuo. Com paixão incomparável pelos jogos e compromisso inabalável com os clientes, a MerchantStore é o destino final para verdadeiros amantes de jogos. Visite-nos e descubra por que somos a escolha número um para os verdadeiros aficionados por jogos.
 
 "HEHEHEA! Thank you."
 

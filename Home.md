@@ -1,6 +1,6 @@
 ## Bem vindo a MerchantStore!
 
-![projeto merchant store defff](https://github.com/ThiagoGS1/MerchantStore-Project/assets/117042643/8a245e8b-7772-4652-b574-00a5502c9394)
+![teste](https://github.com/ThiagoGS1/MerchantStore-Project/assets/117042643/13819c52-6bd3-4433-8ced-2607073f12e6)
 
 Descubra uma experiência única na ** MerchantStore!** O Destino Definitivo para os Amantes de Jogos de mídia física!
 Se você é um verdadeiro entusiasta do mundo gamer, então a MerchantStore é o lugar onde seus sonhos se tornam realidade. Somos muito mais do que uma simples loja de jogos de mídia física, surgimos principalmente em momentos convenientes e oferecemos produtos exclusivos e variados de acordo com a necessidade do cliente.

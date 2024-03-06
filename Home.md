@@ -1,5 +1,7 @@
 ## Bem vindo a MerchantStore!
 
+
+
 Descubra uma experiência única na ** MerchantStore!** O Destino Definitivo para os Amantes de Jogos de mídia física!
 Se você é um verdadeiro entusiasta do mundo gamer, então a MerchantStore é o lugar onde seus sonhos se tornam realidade. Somos muito mais do que uma simples loja de jogos de mídia física, surgimos principalmente em momentos convenientes e oferecemos produtos exclusivos e variados de acordo com a necessidade do cliente.
 

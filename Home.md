@@ -1,6 +1,7 @@
 ## Bem vindo a MerchantStore!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![teste](https://github.com/ThiagoGS1/MerchantStore-Project/assets/117042643/d0dee954-3b3e-46b6-b41e-4adda0ad3ded)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![teste](https://github.com/ThiagoGS1/MerchantStore-Project/assets/117042643/d0dee954-3b3e-46b6-b41e-4adda0ad3ded)
 
 Descubra uma experiência única na ** MerchantStore!** O Destino Definitivo para os Amantes de Jogos de mídia física!
 Se você é um verdadeiro entusiasta do mundo gamer, então a MerchantStore é o lugar onde seus sonhos se tornam realidade. Somos muito mais do que uma simples loja de jogos de mídia física, surgimos principalmente em momentos convenientes e oferecemos produtos exclusivos e variados de acordo com a necessidade do cliente.

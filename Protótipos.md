@@ -11,7 +11,7 @@
 **Thiago Garcia - R.A: 22.122.003-1**
 ![image](https://github.com/ThiagoGS1/MerchantStore-Project/assets/50757333/9736a79d-09af-4347-bb5e-2664dbad20f1)
 
-**Lucas Dias - RA: 22.122.065-0**
+**Lucas Dias - R.A: 22.122.065-0**
 ![image](https://github.com/ThiagoGS1/MerchantStore-Project/assets/50757333/b0bd6343-b52a-4930-890d-d6e425ff1a9a)
 
 

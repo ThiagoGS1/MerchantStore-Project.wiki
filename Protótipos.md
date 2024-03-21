@@ -3,7 +3,7 @@
 ![image](https://github.com/ThiagoGS1/MerchantStore-Project/assets/50757333/e9c62ea8-423a-4486-96af-5323808a7bae)
 
 # **Processo de Cadastro de Produto**
-**Guilherme Couto**
+**Guilherme Couto - R.A 22.122.000-3**
 ![image](https://github.com/ThiagoGS1/MerchantStore-Project/assets/50757333/2b190599-31c2-4ab5-8a8a-4665661b8932)
 
 

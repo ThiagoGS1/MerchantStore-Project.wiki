@@ -1,1 +1,1 @@
-text
+![image](https://github.com/ThiagoGS1/MerchantStore-Project/assets/117042643/dd5ef389-922b-49d1-9aea-10fabca5ef6c)
